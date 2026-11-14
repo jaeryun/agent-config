@@ -1,0 +1,14 @@
+{
+  "name": "personal-agent-config",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "ai:generate": "rulesync generate"
+  },
+  "devDependencies": {
+    "rulesync": "43.8.0"
+  }
+}

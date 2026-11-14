@@ -1,0 +1,41 @@
+# Personal overrides and credentials
+.env
+.env.*
+*.local.yml
+*.local.yaml
+config.local.yaml
+.local/
+auth.json
+credentials.json
+secrets.*
+
+# Client runtime state is not configuration source
+*.db
+*.db-*
+*.log
+*.lock
+agent/sessions/
+agent/blobs/
+agent/cache/
+agent/logs/
+agent/terminal-sessions/
+agent/custom-session-files/
+agent/config-backups/
+
+# Local tooling
+.DS_Store
+node_modules/
+.tmp/
+.agent-config/
+
+# Rulesync local choices and generated client files
+/rulesync.local.jsonc
+/.rulesync.local/
+/.agents/
+/.claude/
+/.codex/
+/.omp/
+/.opencode/
+/CLAUDE.md
+/opencode.json
+/opencode.jsonc
