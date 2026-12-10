@@ -9,7 +9,7 @@
 - `.rulesync/rules/orchestration.md`: 메인의 위임·조율·통합·완료 판단 지침. 메인은 해당 작업 전에 읽는다.
 - `.rulesync/subagents/*.md`: 공통 역할과 클라이언트별 메타데이터.
 - `docs/agents-reference.md`, `docs/development-reference.md`, `docs/orchestrator-reference.md`: 각 지침의 근거 주석판. 지침을 수정하면 대응하는 본문과 주석도 갱신한다.
-- `ORCHESTRATOR.original.md`, `docs/ref/`: 과거 원본과 참고 자료이며 배포 대상이 아니다.
+- `docs/ref/`: 참고 자료이며 배포 대상이 아니다.
 
 설치된 파일을 직접 고치지 말고 정본을 수정한 뒤 Rulesync로 생성한다. 모델·effort·계정·권한·동시 실행 수 등 개인 설정은 요청 없이 변경하지 않는다. OMP에서는 `deep`, `image-analyst`만 사용자 역할로 생성하고 내장 역할은 유지한다.
 

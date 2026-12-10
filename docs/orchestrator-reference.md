@@ -9,7 +9,7 @@
      C5: [Claude Fable 5](ref/claude-fable-5.md)
      O55: [Claude Opus 5.5](ref/claude-opus-5-5.md)
      A: [공통 기본 지침](../.rulesync/rules/behavior.md)
-     R0: [개정 전 원본](../ORCHESTRATOR.original.md)
+     R0: 개정 전 원본. 저장소에 보관하지 않으며, 아래 R0 표기는 개정 이력 참조용이다.
      S: ~/dev/scc_v2/docs/ai/rules/always/orchestration.md (별도 저장소의 중간 정리본)
      CC: [Claude Code 서브에이전트](https://code.claude.com/docs/en/sub-agents.md)
      OP: [OpenAI 실무 가이드 p.8](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf#page=8)
