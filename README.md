@@ -12,7 +12,7 @@
 | `.rulesync/subagents/*.md` | 공통 역할 본문과 클라이언트별 메타데이터 |
 | `AGENTS.md` | 이 저장소를 수정하는 에이전트의 작업 안내. 배포하거나 생성하지 않는다 |
 | `docs/*-reference.md` | 각 지침의 근거 주석판. 해당 정본과 함께 갱신한다 |
-| `ORCHESTRATOR.original.md`, `docs/ref/` | 과거 원본과 참고 자료. 배포하지 않는다 |
+| `docs/ref/` | 참고 자료. 배포하지 않는다 |
 | `rulesync.jsonc`, `package-lock.json` | 생성 설정과 Rulesync 버전 고정 |
 
 배포할 규칙 정본은 `behavior.md`, `development.md`, `orchestration.md`다. `startup.md`나 별도의 루트 오케스트레이션 정본은 두지 않는다. YAML frontmatter는 Rulesync가 대상과 생성 형식을 판단하는 메타데이터다.
@@ -61,7 +61,7 @@ Rulesync는 `root: true`인 정본이 없다는 권고 경고를 출력할 수 �
 
 ## OMP 역할과 개인 설정
 
-OMP에는 `deep`, `image-analyst`만 `~/.omp/agent/agents/`에 생성한다. `task`, `scout`, `sonic`, `reviewer`, `security-reviewer`는 OMP 내장 정의를 유지한다. 이 다섯 역할의 공통 본문은 Claude Code·Codex CLI·OpenCode용 생성에 사용한다.
+OMP에는 `deep`, `image-analyst`만 `~/.omp/agent/agents/`에 생성한다. `task`, `scout`, `sonic`, `reviewer`, `security-reviewer`는 OMP 내장 정의를 그대로 쓰며 이 저장소에 복제하지 않는다. Claude Code·Codex CLI·OpenCode에도 이 다섯 역할을 생성하지 않는다.
 
 OMP의 `task.agentModelOverrides`를 그대로 사용하며 정본에 모델·effort를 고정하지 않는다. MCP·hook·인증·권한 설정은 위 명령의 생성 대상이 아니다. OpenCode의 규칙 등록처럼 해당 기능에 필요한 설정 갱신은 Rulesync가 수행한다.
 
